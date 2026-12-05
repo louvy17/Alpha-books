@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#213f35">
+    <title>Alpha Books · Hiệu sách</title>
+    <link rel="preload" href="assets/fonts/noto-sans-regular.woff" as="font" type="font/woff" crossorigin>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <a class="skip" href="#main">Đến nội dung</a>
+
+    <header id="header"></header>
+    <main id="main" tabindex="-1"></main>
+
+    <footer>
+      <strong>Alpha Books</strong>
+      <span>Hiệu sách trực tuyến · N12</span>
+
+      <label>
+        Phiên bản
+        <select id="version" aria-label="Phiên bản demo">
+          <option value="0">V0 · Khám phá</option>
+          <option value="1">V1 · Mua hàng</option>
+          <option value="2">V2 · Quản trị</option>
+        </select>
+      </label>
+    </footer>
+
+    <div id="notice" role="status" aria-live="polite"></div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
